@@ -1,5 +1,8 @@
+
 import express from "express";
 import cors from "cors";
+
+import jobRoutes from "./routes/job.routes.js";
 
 const app = express();
 
@@ -14,5 +17,8 @@ app.get("/", (req, res) => {
         message: "Cynbit Careers API is running!"
     });
 });
+
+// Job API routes
+app.use("/api/jobs", jobRoutes);
 
 export default app;
