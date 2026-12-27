@@ -33,8 +33,10 @@ function Footer() {
 
                     <p>© {new Date().getFullYear()} Cynbit Careers</p>
                     <p className="footer-note">
-                        Prototype job listings for demonstration purposes.
-                    </p>
+    Independent project prototype. All job listings are sample data
+    and do not represent actual or verified vacancies at Cynbit Technologies.
+    Not connected to Cynbit's recruitment database.
+</p>
                 </div>
             </div>
         </footer>
